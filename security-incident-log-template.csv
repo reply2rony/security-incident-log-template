@@ -1,0 +1,7 @@
+incident_id,date_detected,category,severity,status,owner_role,summary_sample,action_taken_sample,lesson_sample
+INC-001,2026-01-05,Phishing email,Medium,Closed,IT Support,Sample: staff reported a suspicious invoice email,"Sample: email removed, sender blocked, reminder sent",Sample: reporting button made reports faster
+INC-002,2026-01-12,Malware alert,High,Closed,IT Support,Sample: antivirus flagged a downloaded file on a test PC,"Sample: device isolated, file quarantined, scan completed",Sample: block downloads from unknown sites
+INC-003,2026-01-20,Account lockout,Low,Closed,Helpdesk,Sample: repeated failed logins on a sample account,Sample: password reset after identity check,Sample: remind users about MFA prompts
+INC-004,2026-02-02,Lost device,High,Under review,IT Lead,Sample: sample laptop reported missing,"Sample: account sessions revoked, device marked lost",Sample: keep asset list and owner updated
+INC-005,2026-02-10,Suspicious login,Medium,Open,IT Support,Sample: login from an unusual location on a test account,"Sample: user contacted, sessions checked",Sample: turn on login alerts for all admins
+INC-006,2026-02-18,Software vulnerability,Medium,Closed,IT Lead,Sample: outdated browser found on sample PCs,"Sample: update pushed, versions rechecked",Sample: schedule monthly patch review
